@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tavla-analyzer"
+version = "0.1.0"
+description = "Türk Tavlası stratejik karar analizi — game theory tabanlı araştırma aracı"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+    "plotly>=5.15",
+    "click>=8.1",
+    "structlog>=23.0",
+    "jinja2>=3.1",
+    "tqdm>=4.65",
+    "numba>=0.57",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "mypy>=1.5",
+    "ruff>=0.0.290",
+]
+pdf = [
+    "weasyprint>=60.0",
+]
+
+[project.scripts]
+tavla-analyze = "tavla_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short"
+
+[tool.mypy]
+strict = true
+python_version = "3.10"
+mypy_path = "src"
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I", "N", "W"]

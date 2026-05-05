@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Başlangıç pozisyonu",
+    "board": [2, 0, 0, 0, 0, -5, 0, -3, 0, 0, 0, 5, 0, 5, 0, 0, 3, 0, 5, 0, 0, 0, 0, -2],
+    "bar": [0, 0],
+    "borne_off": [0, 0],
+    "turn": 0,
+    "phase": "opening",
+    "notes": "Türk Tavlası standart açılış pozisyonu"
+  },
+  {
+    "name": "Race pozisyonu — O1 önde",
+    "board": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -3, -3, -3, -3, 5, 5, 5, 0, 0, 0, 0],
+    "bar": [0, 0],
+    "borne_off": [0, 0],
+    "turn": 0,
+    "phase": "race",
+    "notes": "Kontak yok, O1 home'a yakın"
+  },
+  {
+    "name": "Blitz — O2 bar'da",
+    "board": [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 5, 0, 0, 3, 0, 5, 0, 0, 0, 0, 0],
+    "bar": [0, 2],
+    "borne_off": [0, 0],
+    "turn": 0,
+    "phase": "blitz",
+    "notes": "O2 bar'da, O1 saldırı devam ettirmeli"
+  }
+]
